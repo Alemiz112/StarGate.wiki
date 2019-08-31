@@ -8,7 +8,7 @@ You can access StarGate API using class ``GateAPI``. Every methods are static.
 - ``pingAll()`` Exactly same as `ping()` but this will ping all connected clients.
 - ``setResponse(String client, String uuid, String response)`` We use this function to set response of packet based on UUID. Response is then send to client that sent our packet.
 
-If you want to know more consider looking [here](https://github.com/Alemiz112/StarGate/blob/pre-release/src/alemiz/stargate/gate/GateAPI.java).
+If you want to know more consider looking [here](https://github.com/Alemiz112/StarGate/blob/master/src/main/java/alemiz/stargate/gate/GateAPI.java).
 
 ### 📦Packet Handling
 Received Packets are handled by CustomPacketEvent. Official Packets are handled automaticly. </br>
@@ -20,10 +20,10 @@ public StarGatePacket getPacket() {
   return packet;
 }
 ```
-See full [CustomPacketEvent](https://github.com/Alemiz112/StarGate/blob/pre-release/src/alemiz/stargate/gate/events/CustomPacketEvent.java) class.
+See full [CustomPacketEvent](https://github.com/Alemiz112/StarGate/blob/master/src/main/java/alemiz/stargate/gate/events/CustomPacketEvent.java) class.
 
 ### ⚙️Creating Own Packets
-For better understanding please read [StarGatePacket](https://github.com/Alemiz112/StarGate/blob/pre-release/src/alemiz/stargate/gate/packets/StarGatePacket.java) and [WelcomePacket](https://github.com/Alemiz112/StarGate/blob/pre-release/src/alemiz/stargate/gate/packets/WelcomePacket.java).
+For better understanding please read [StarGatePacket](https://github.com/Alemiz112/StarGate/blob/master/src/main/java/alemiz/stargate/gate/packets/StarGatePacket.java) and [WelcomePacket](https://github.com/Alemiz112/StarGate/blob/master/src/main/java/alemiz/stargate/gate/packets/WelcomePacket.java).
 
 ### Convertor
 Convertor is used for ``encoding`` and ``decoding`` packets. We can use it for static and nonstatic usage</br>
