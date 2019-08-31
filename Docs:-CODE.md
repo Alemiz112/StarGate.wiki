@@ -2,7 +2,7 @@
 Here we will show some important parts of code witch is useful to understand.
 
 ### Server class:
-Full code of Server class can be found [here](https://github.com/Alemiz112/StarGate/blob/pre-release/src/alemiz/stargate/gate/Server.java).
+Full code of Server class can be found [here](https://github.com/Alemiz112/StarGate/blob/master/src/main/java/alemiz/stargate/gate/Server.java).
 ```java
 /**
 * Settings of StarGate protocol, communication services and more
@@ -46,7 +46,7 @@ private void initPackets(){
     }
 ```
 ### StarGatePacket class:
-Code of StarGatePacket class can be found [here](https://github.com/Alemiz112/StarGate/blob/pre-release/src/alemiz/stargate/gate/packets/StarGatePacket.java).
+Code of StarGatePacket class can be found [here](https://github.com/Alemiz112/StarGate/blob/master/src/main/java/alemiz/stargate/gate/packets/StarGatePacket.java).
 ```java
 /* This class helps you to create your own/custom Packets
 * Your packet must extend this class so 'extends StarGatePacket'
@@ -91,7 +91,7 @@ public abstract class StarGatePacket implements Cloneable{
 }
 ```
 ### Example Packet:
-AS example we will use [WelcomePacket](https://github.com/Alemiz112/StarGate/blob/pre-release/src/alemiz/stargate/gate/packets/WelcomePacket.java). Here are shown only needed functions witch **must be** in every packet.
+AS example we will use [WelcomePacket](https://github.com/Alemiz112/StarGate/blob/master/src/main/java/alemiz/stargate/gate/packets/WelcomePacket.java). Here are shown only needed functions witch **must be** in every packet.
 ##### Decoding:
 ```java
 public void decode() {
